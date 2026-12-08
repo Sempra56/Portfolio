@@ -1,0 +1,14 @@
+{
+  "meta": { "title": "Rhizlène Russo — Portfolio", "description": "Portfolio of Rhizlène Russo, mechatronics engineering student" },
+  "nav": { "home": "Home", "skills": "Skills", "projects": "Projects", "timeline": "Journey", "contact": "Contact", "menu": "Main navigation" },
+  "hero": { "greeting": "Hi, I'm", "cta": "See my projects", "contact": "Contact me", "duoNote": "Why a joint portfolio? We're a pair of mechatronics engineering students who collaborate on every project: Mateo on hardware (CAD, electronics, prototyping) and Rhizlène on software & AI (embedded programming, automation). Every project below notes who did what, and you can filter to see only one person's work.", "scrollCue": "Scroll to discover our projects" },
+  "skills": { "title": "Skills", "eyebrow": "My skills", "intro": "My technical skills, training and strengths.", "chartLabel": "Technology weight across my projects (%)", "toggleBar": "Bars", "toggleRadar": "Radar", "chartAria": "Skills chart", "core": "Core skills", "highlights": "Highlights", "distribution": "Technologies used across my projects", "profileTitle": "Competency profile", "profileIntro": "My skills in hardware, embedded systems, programming, AI, tools and management, on a 0-5 mastery scale.", "profileAria": "Competency profile radar chart", "level": "Level", "axisCad": "CAD & Hardware", "axisEmbedded": "Embedded Systems", "axisProgramming": "Programming", "axisAi": "AI & Automation", "axisTools": "Tools & Collaboration", "axisManagement": "Management & Leadership" },
+  "projects": { "title": "Projects", "eyebrow": "My work", "all": "All", "filter": "Filter by technology", "details": "View project", "back": "Back to projects", "photosSoon": "Photos coming soon", "context": "Context", "problem": "Problem", "solution": "Solution", "stack": "Stack", "result": "Result", "contributions": "Who did what", "links": "Links", "demo": "Demo", "repo": "Source code", "close": "Close", "status": { "private": "Private", "public": "Public", "wip": "In progress", "done": "Done" }, "empty": "No project matches this filter." },
+  "person": { "label": "Show work by", "all": "Both" },
+  "timeline": { "title": "Journey", "eyebrow": "My journey" },
+  "contact": { "title": "Contact", "eyebrow": "Let's talk", "text": "I'm looking for a two-year work-study placement in mechatronics starting in September 2027. Feel free to get in touch.", "github": "GitHub", "linkedin": "LinkedIn", "email": "Email" },
+  "theme": { "toggle": "Toggle theme", "light": "Light mode", "dark": "Dark mode" },
+  "lang": { "label": "Language", "fr": "Français", "en": "English" },
+  "footer": { "rights": "All rights reserved." },
+  "skip": "Skip to content"
+}

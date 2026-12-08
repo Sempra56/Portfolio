@@ -1,0 +1,90 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Typography: Inter for body copy (clean, highly legible, the de-facto standard for professional
+   tech/engineering portfolios) and Lexend for headings (a slightly more distinctive, geometric
+   display face) — a deliberate two-font pairing for a more "designed" editorial feel instead of
+   relying on the generic OS system-font stack. Loaded via Google Fonts in Layout.astro's <head>. */
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-heading: "Lexend", "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+h1, h2, h3, h4, .font-heading { font-family: var(--font-heading); letter-spacing: -0.01em; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { transition: none !important; opacity: 1 !important; transform: none !important; }
+}
+.reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
+.reveal.visible { opacity: 1; transform: none; }
+
+/* Staggered reveal: direct children of a [data-stagger] container fade/slide in one after another
+   instead of all at once, used for card grids (projects, journey, skills) to feel more alive. */
+[data-stagger] > * { opacity: 0; transform: translateY(16px); transition: opacity .5s ease, transform .5s ease; }
+[data-stagger].visible > * { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  [data-stagger] > * { transition: none !important; opacity: 1 !important; transform: none !important; }
+}
+
+/* First-paint entrance animation for the hero: plays immediately on load (not scroll-triggered)
+   so the page feels alive the instant a visitor lands, encouraging them to keep exploring. */
+@keyframes hero-in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+.hero-in { animation: hero-in .7s ease both; }
+@media (prefers-reduced-motion: reduce) {
+  .hero-in { animation: none !important; opacity: 1 !important; transform: none !important; }
+}
+
+/* Gentle bouncing scroll cue inviting the visitor further down the page. */
+@keyframes bounce-cue { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
+.scroll-cue { animation: bounce-cue 2s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .scroll-cue { animation: none !important; }
+}
+
+/* Site-wide accent colour: tracks the active person filter so buttons, links and highlights
+   across every section "recall" the same colour as the selected profile (indigo = Mateo,
+   pink = Rhizlène, indigo = neutral default when both are shown). */
+:root, html[data-person="mateo"], html[data-person="all"] {
+  --accent: #3730a3;
+  --accent-dark: #27225c;
+  --accent-soft: #eef2ff;
+}
+html[data-person="rhizlene"] {
+  --accent: #9d174d;
+  --accent-dark: #6b1037;
+  --accent-soft: #fdf2f8;
+}
+html.dark { --accent-soft: rgba(79, 70, 229, 0.16); }
+html.dark[data-person="rhizlene"] { --accent-soft: rgba(157, 23, 77, 0.2); }
+* { transition: background-color .25s ease, border-color .25s ease, color .25s ease; }
+
+/* Small uppercase kicker labels used above section headings for an editorial feel. */
+.eyebrow { font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+
+/* Person filter: hide the other person's blocks, and projects they didn't contribute to. */
+html[data-person="mateo"] [data-person="rhizlene"] { display: none; }
+html[data-person="rhizlene"] [data-person="mateo"] { display: none; }
+html[data-person="mateo"] [data-authors]:not([data-authors~="mateo"]) { display: none; }
+html[data-person="rhizlene"] [data-authors]:not([data-authors~="rhizlene"]) { display: none; }
+/* Content relevant only when both profiles are shown (e.g. the "why a joint portfolio" note). */
+html:not([data-person="all"]) [data-only-all] { display: none; }
+
+/* When the Hero's side-by-side cards are filtered down to a single person, let that remaining
+   card span the full grid width instead of leaving half the row empty. */
+html[data-person="mateo"] #home [data-person="mateo"],
+html[data-person="rhizlene"] #home [data-person="rhizlene"] { grid-column: 1 / -1; }
+
+/* Subtle engineering blueprint grid used as a page-wide backdrop. */
+.bg-grid-pattern {
+  background-image:
+    linear-gradient(to right, rgba(55, 48, 163, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(55, 48, 163, 0.07) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+.dark .bg-grid-pattern {
+  background-image:
+    linear-gradient(to right, rgba(129, 140, 248, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(129, 140, 248, 0.08) 1px, transparent 1px);
+}
+

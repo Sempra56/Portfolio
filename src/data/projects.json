@@ -1,0 +1,278 @@
+[
+  {
+    "id": "litepro-studio",
+    "title": { "fr": "litepro-studio", "en": "litepro-studio" },
+    "description": {
+      "fr": "Plateforme interactive de team building avec éditeur de scénarios no-code.",
+      "en": "Interactive team-building platform with a no-code scenario editor."
+    },
+    "context": {
+      "fr": "LitePro est une plateforme interactive destinée à l'organisation d'évènements de team building, pensée pour être prise en main par des utilisateurs non techniques.",
+      "en": "LitePro is an interactive platform for running team-building events, designed to be usable by non-technical organisers."
+    },
+    "problem": {
+      "fr": "Les animateurs d'évènements avaient besoin de créer et personnaliser des scénarios interactifs sans dépendre d'une équipe technique à chaque évolution.",
+      "en": "Event facilitators needed to create and customise interactive scenarios without depending on a technical team for every change."
+    },
+    "solution": {
+      "fr": "Co-direction technique de la plateforme : conception et développement d'un éditeur de scénarios no-code permettant de créer et personnaliser des déroulés d'évènements interactifs, et maintenance de l'infrastructure cœur de la plateforme.",
+      "en": "Co-led the technical development of the platform: designed and built a no-code scenario editor to create and customise interactive event flows, and maintain the platform's core infrastructure."
+    },
+    "result": {
+      "fr": "Projet toujours en développement : aucun évènement réalisé pour le moment, pas encore de retours clients.",
+      "en": "Still in development: no events run yet and no client feedback so far."
+    },
+    "stack": ["TypeScript"],
+    "languages": { "TypeScript": 99.5 },
+    "image": "images/litepro-studio/scenario-editor-illustration.png",
+    "demo": "",
+    "repo": "https://github.com/mateolassegue/litepro-studio",
+    "showRepoLink": false,
+    "status": "wip",
+    "authors": ["mateo", "rhizlene"]
+  },
+  {
+    "id": "nexus-workspace",
+    "title": { "fr": "Nexus-Workspace", "en": "Nexus-Workspace" },
+    "description": {
+      "fr": "Extension VS Code agentique pour l'orchestration d'un cluster d'IA locale.",
+      "en": "Agentic AI VS Code extension for local AI cluster orchestration."
+    },
+    "context": {
+      "fr": "Nexus Workspace est une extension Visual Studio Code pensée pour piloter un cluster d'IA locale directement depuis l'éditeur.",
+      "en": "Nexus Workspace is a Visual Studio Code extension built to drive a local AI cluster directly from the editor."
+    },
+    "problem": {
+      "fr": "Le concept initial, pensé comme une application autonome, ne permettait pas une intégration fluide dans le flux de travail des développeurs.",
+      "en": "The initial concept, built as a standalone app, didn't integrate smoothly into developers' workflows."
+    },
+    "solution": {
+      "fr": "Pivot vers une extension VS Code dédiée : conception de l'architecture complète (frontend et backend) assurant une intégration UI fluide et la communication avec le cluster local, en équipe de deux personnes.",
+      "en": "Pivoted to a dedicated VS Code extension: engineered the full-stack codebase (frontend and backend) for seamless UI integration and local cluster communication, as a two-person team."
+    },
+    "result": {
+      "fr": "Projet actuellement en pause.",
+      "en": "Currently on hold."
+    },
+    "stack": ["JavaScript", "TypeScript"],
+    "languages": { "JavaScript": 97.1, "TypeScript": 1.8 },
+    "image": "images/nexus-workspace/ai-cluster-illustration.png",
+    "demo": "",
+    "repo": "https://github.com/Sempra56/Nexus-Workspace",
+    "showRepoLink": false,
+    "status": "private",
+    "authors": ["mateo", "rhizlene"],
+    "contributions": {
+      "mateo": {
+        "fr": "Conception du schéma de fonctionnement et de la gestion des multi-agents, ainsi que l'intégration de l'extension dans VS Code.",
+        "en": "Designed the operating scheme and multi-agent management, and integrated the extension into VS Code."
+      },
+      "rhizlene": {
+        "fr": "Initiatrice du projet et de son architecture, j'ai fait pivoter une application autonome vers une extension VS Code dédiée. J'ai développé l'ensemble du code de l'extension (frontend et backend) pour une intégration UI fluide et la communication avec le cluster local, en co-gérant la répartition des tâches avec Mateo.",
+        "en": "Initiated the project and its architecture, pivoting an initial standalone application into a dedicated VS Code extension. Engineered the full-stack extension codebase (frontend & backend) for seamless UI integration and local cluster communication, co-managing task delegation with Mateo."
+      }
+    }
+  },
+  {
+    "id": "mrs",
+    "title": { "fr": "MRS", "en": "MRS" },
+    "description": {
+      "fr": "Contrôleur MIDI personnalisé et logiciel embarqué pour le pilotage d'un DAW (Digital Audio Workstation).",
+      "en": "Custom MIDI controller and embedded software for Digital Audio Workstation (DAW) control."
+    },
+    "context": {
+      "fr": "MRS vise à concevoir une console numérique inspirée des M32 de Behringer, mais modulable et appuyée sur des logiciels DAW comme Ableton Live, capables de rivaliser avec les meilleures consoles du marché en matière de modulation des pistes (FX, Send, Automation). Le projet part d'un constat personnel : avec une formation d'ingénieur du son, je devais tout piloter à la souris, ce qui ralentit le travail et fait perdre le geste d'une vraie console. L'objectif est de construire un contrôleur MIDI physique qui retrouve ces sensations, avec un ESP32 qui communique en MIDI avec Ableton ou un autre DAW, y compris propriétaire.y compris propriétaire.",
+      "en": "MRS aims to design a digital console inspired by Behringer's M32, but modular and built on DAW software like Ableton Live, capable of rivalling the best consoles on the market for track modulation (FX, Send, Automation). The project starts from a personal observation: with a sound engineering background, I had to control everything with the mouse, which slows the work and loses the feel of a real console. The goal is a physical MIDI controller that brings that feel back, with an ESP32 talking MIDI to Ableton or another DAW, including proprietary ones."
+    },
+    "problem": {
+      "fr": "Utiliser un PC comme console nécessite une interface Homme-Machine reproduisant les sensations d'une console physique ; les contrôleurs MIDI du marché ne s'adaptent généralement qu'à un seul usage (le studio).",
+      "en": "Using a PC as a console requires a human-machine interface that reproduces the feel of a physical console; off-the-shelf MIDI controllers are usually built for a single use case (the studio)."
+    },
+    "solution": {
+      "fr": "Développement d'un driver et d'un contrôleur MIDI sur mesure avec Visual Studio (C, C++, C#, XAML), d'un site compagnon avec VS Code, et conception du boîtier/matériel sous FreeCAD (open-source). Organisation du projet avec Microsoft Loop, en binôme avec Rhizlène qui apporte la rigueur de suivi du projet.",
+      "en": "Developed a custom driver and MIDI controller with Visual Studio (C, C++, C#, XAML), a companion website with VS Code, and hardware/enclosure design in FreeCAD (open-source). Project organised with Microsoft Loop, working as a duo with Rhizlène, who brings rigorous project tracking."
+    },
+    "result": {
+      "fr": "Finalisation du driver en cours, avec des tests logiciels plus ou moins avancés ; premiers prototypes matériels réalisés.",
+      "en": "Driver finalisation in progress, with software tests at varying stages of completion; first hardware prototypes built."
+    },
+    "stack": ["C", "C++", "C#", "XAML", "FreeCAD"],
+    "stackByPerson": {
+      "mateo": ["C", "C++", "FreeCAD"],
+      "rhizlene": ["C", "C++", "C#", "XAML"]
+    },
+    "languages": {},
+    "image": "images/mrs/midi-daw-illustration.png",
+    "gallery": ["images/mrs/console-angle.jpg", "images/mrs/console-screens.jpg"],
+    "demo": "",
+    "repo": "",
+    "showRepoLink": false,
+    "status": "wip",
+    "authors": ["mateo", "rhizlene"],
+    "contributions": {
+      "mateo": {
+        "fr": "Conception d'un contrôleur MIDI sur mesure pour le pilotage d'un DAW, combinant commandes physiques et électronique à microcontrôleur. Développement des architectures matérielle et firmware pour une interaction réactive à faible latence, en explorant l'ergonomie du boîtier, le choix des composants et la validation des prototypes PCB.",
+        "en": "Designed a custom MIDI controller for DAW control, combining physical controls and microcontroller-based electronics. Developed hardware and firmware architectures focused on responsive, low-latency interaction, exploring enclosure ergonomics, component sourcing and PCB prototype validation."
+      },
+      "rhizlene": {
+        "fr": "Direction du développement logiciel embarqué : pilotes MIDI, DLL et interfaces applicatives sur mesure en C, C++, C# et XAML. Co-conception de l'architecture matérielle (circuits électroniques, prototypage PCB) et gestion de l'organisation du projet et de la résolution de problèmes transverses matériel/logiciel.",
+        "en": "Led embedded software development: custom MIDI drivers, DLLs and application interfaces in C, C++, C# and XAML. Co-designed the hardware architecture (electronic circuits, PCB prototyping) and managed project organisation and cross-functional hardware/software troubleshooting."
+      }
+    }
+  },
+  {
+    "id": "e-marche",
+    "title": { "fr": "e-Marché — Livraison de produits locaux", "en": "e-Marché — Local Produce Delivery" },
+    "description": {
+      "fr": "Marché en ligne factice pour la vente et la livraison de produits frais et locaux.",
+      "en": "Mock online marketplace for selling and delivering fresh, local produce."
+    },
+    "context": {
+      "fr": "Projet d'entraînement mené avec Rhizlène pour se confronter à la création de valeur et à la gestion d'un projet professionnel sur un thème exotique par rapport à nos connaissances initiales.",
+      "en": "A training project run with Rhizlène to practise creating value and running a professional-style project on a theme far from our initial skill set."
+    },
+    "problem": {
+      "fr": "Permettre aux clients d'accéder à des produits frais et locaux 24h/24, en prenant en compte les producteurs du coin et en organisant une livraison groupée sur un même jour.",
+      "en": "Give customers 24/7 access to fresh, local produce, accounting for local farmers and organising grouped deliveries on a single day."
+    },
+    "solution": {
+      "fr": "Conception d'un site web en HTML/CSS/JavaScript avec une charte graphique dédiée, une liste de courses pré-enregistrée et une base de données factice (mais fonctionnelle) des utilisateurs et des fermiers.",
+      "en": "Built a website in HTML/CSS/JavaScript with a dedicated visual identity, a pre-saved shopping list, and a mock but functional database of users and farmers."
+    },
+    "result": {
+      "fr": "Test de lancement du projet, réalisé sans la partie administrative. Captures d'écran perdues.",
+      "en": "Launch test of the project, carried out without the administrative side. Screenshots were lost."
+    },
+    "stack": ["HTML", "CSS", "JavaScript"],
+    "languages": {},
+    "image": "images/e-marche/delivery-illustration.png",
+    "demo": "",
+    "repo": "",
+    "showRepoLink": false,
+    "status": "done",
+    "authors": ["mateo", "rhizlene"]
+  },
+  {
+    "id": "crubs",
+    "title": { "fr": "CRUBS — Coupe de France de robotique 2027", "en": "CRUBS — French Robotics Cup 2027" },
+    "description": {
+      "fr": "Robot autonome avec bras robotique pour la Coupe de France de robotique 2027, à Lorient.",
+      "en": "Autonomous robot with a robotic arm for the French Robotics Cup 2027, in Lorient."
+    },
+    "context": {
+      "fr": "Projet mené en équipe avec Rhizlène dans le cadre de la Coupe de France de robotique 2027, visant à concevoir un robot autonome capable de réaliser les épreuves imposées par le règlement de la compétition.",
+      "en": "A team project with Rhizlène for the French Robotics Cup 2027, aiming to build an autonomous robot able to complete the challenges set by the competition's rules."
+    },
+    "problem": {
+      "fr": "Concevoir un robot fiable et autonome, incluant un bras robotique pour la manipulation d'objets, capable de naviguer et d'agir sans intervention humaine pendant les manches de la compétition.",
+      "en": "Design a reliable, autonomous robot, including a robotic arm for manipulating objects, able to navigate and act without human intervention during competition rounds."
+    },
+    "solution": {
+      "fr": "Développement du robot autonome et de son bras robotique : prototypage rapide, résolution de problèmes mécaniques/électroniques, intégration système et contrôle de trajectoire, en binôme avec Rhizlène.",
+      "en": "Developed the autonomous robot and its robotic arm: rapid prototyping, mechanical/electronic troubleshooting, system integration and trajectory control, working as a duo with Rhizlène."
+    },
+    "result": {
+      "fr": "En préparation pour la Coupe de France de robotique 2027 ; résultat à venir après la compétition.",
+      "en": "In preparation for the 2027 French Robotics Cup; outcome to come after the competition."
+    },
+    "stack": ["SolidWorks", "C/C++", "Python", "Control Systems"],
+    "stackByPerson": {
+      "mateo": ["SolidWorks", "C/C++"],
+      "rhizlene": ["Python", "Control Systems", "C/C++"]
+    },
+    "languages": {},
+    "image": "images/crubs/robot-arm-illustration.png",
+    "demo": "",
+    "repo": "",
+    "showRepoLink": false,
+    "status": "wip",
+    "authors": ["mateo", "rhizlene"],
+    "contributions": {
+      "mateo": {
+        "fr": "Développement du bras robotique avec vision par IA, et participation à la fabrication du robot de compétition.",
+        "en": "Developed the robotic arm with AI vision, and took part in building the competition robot."
+      },
+      "rhizlene": {
+        "fr": "Responsable de la partie software/IA : logique de navigation autonome et intelligence embarquée du robot.",
+        "en": "Leads the software/AI side: autonomous navigation logic and the robot's embedded intelligence."
+      }
+    }
+  },
+  {
+    "id": "power-automate",
+    "title": { "fr": "Power Automate — Automatisation de vidéos IA", "en": "Power Automate — AI Video Automation" },
+    "description": {
+      "fr": "Automatisation de la création de vidéos d'actualité à l'aide de l'IA, avec Power Automate.",
+      "en": "AI-assisted news video creation automated with Power Automate."
+    },
+    "context": {
+      "fr": "Projet expérimental mené avec Rhizlène pendant la période d'essai gratuite de Power Automate, pour tester la création automatisée de vidéos basées sur l'actualité (initialement Wikipédia, d'où le nom de la chaîne de test WikiWhiz News). L'objectif était avant tout d'apprendre à enchaîner des services d'IA et d'automatisation. Le flux récupère le contenu d'une page Wikipédia, envoie ce contexte à un générateur de vidéo IA, récupère la vidéo, puis l'envoie dans un logiciel de montage pour ajouter les sous-titres et la voix avant publication sur YouTube.",
+      "en": "Experimental project run with Rhizlène during Power Automate's free trial, testing automated news-based video creation (initially from Wikipedia, hence the test channel name WikiWhiz News). The main goal was to learn how to chain AI and automation services. The flow pulls the content of a Wikipedia page, sends that context to an AI video generator, retrieves the video, then sends it to an editing tool to add subtitles and voice-over before publishing on YouTube."
+    },
+    "problem": {
+      "fr": "Produire des vidéos d'actualité de façon autonome et à faible coût, sans moyens pour un serveur dédié à l'analyse et à la génération en continu.",
+      "en": "Produce news videos autonomously and cheaply, without the budget for a dedicated server for continuous analysis and generation."
+    },
+    "solution": {
+      "fr": "Mise en place de flux d'automatisation avec Power Automate pour générer des vidéos à partir de sources d'actualité, publiées en test sur une chaîne YouTube et TikTok (WikiWhiz News).",
+      "en": "Set up automation flows with Power Automate to generate videos from news sources, published as tests on a YouTube and TikTok channel (WikiWhiz News)."
+    },
+    "result": {
+      "fr": "Quelques vidéos publiées avec succès avant l'expiration de la période d'essai gratuite ; faute de budget pour un serveur dédié, le projet n'a pas été poussé plus loin, mais l'expérience a été enrichissante.",
+      "en": "A few videos were successfully published before the free trial expired; without budget for a dedicated server the project wasn't taken further, but it was a valuable experience."
+    },
+    "stack": ["Power Automate"],
+    "languages": {},
+    "image": "images/power-automate/ai-video-illustration.png",
+    "demo": "",
+    "repo": "",
+    "showRepoLink": false,
+    "status": "done",
+    "authors": ["mateo", "rhizlene"]
+  },
+  {
+    "id": "cmp-composites",
+    "title": { "fr": "CMP Composites — Banc d'essai & plotter CNC", "en": "CMP Composites — Test Rig & CNC Plotter" },
+    "description": {
+      "fr": "Système d'acquisition de données thermo-mécanique et plotter CNC CoreXY pour un fabricant de pièces composites.",
+      "en": "Thermo-mechanical data acquisition system and CoreXY CNC plotter for a composite parts manufacturer."
+    },
+    "context": {
+      "fr": "Stage technique chez CMP Composites : développement d'un banc de mesure pour la caractérisation d'éprouvettes composites et d'une machine de traçage automatisée pour le fibre-kitting (découpe/traçage de renforts avant drapage). J'ai pris en charge l'ensemble du projet, de la conception à la réalisation, en couvrant l'électronique, le logiciel et la mécanique.",
+      "en": "Technical internship at CMP Composites: developed a measurement rig for characterising composite test coupons and an automated tracing machine for fibre-kitting (tracing reinforcement shapes before lay-up). I was in charge of the whole project, from design to build, covering electronics, software and mechanics."
+    },
+    "problem": {
+      "fr": "L'entreprise avait besoin d'un système fiable pour mesurer des grandeurs thermo-mécaniques (jauges de contrainte, thermocouples) sur des éprouvettes, et d'automatiser le traçage de formes de renfort sur tissu, jusqu'alors fait manuellement à partir de fichiers DXF.",
+      "en": "The company needed a reliable system to measure thermo-mechanical quantities (strain gauges, thermocouples) on test coupons, and to automate tracing reinforcement shapes onto fabric, previously done by hand from DXF files."
+    },
+    "solution": {
+      "fr": "Conception d'un système d'acquisition double ESP32 en C/C++ avec liaison sans fil ESP-NOW et multiplexage SPI/I²C pour les capteurs, piloté par une interface tactile LVGL. Conception et assemblage d'un plotter CNC CoreXY à partir de pièces d'imprimante 3D réutilisées, et développement d'une application C++ convertissant des fichiers DXF en G-code pour automatiser le traçage des renforts.",
+      "en": "Designed a dual-ESP32 acquisition system in C/C++ with ESP-NOW wireless links and SPI/I²C sensor multiplexing, driven by an LVGL touchscreen interface. Designed and assembled a CoreXY CNC plotter from repurposed 3D-printer parts, and built a C++ application converting DXF files to G-code to automate reinforcement tracing."
+    },
+    "result": {
+      "fr": "Banc de mesure et plotter CNC fonctionnels, utilisés pour la caractérisation d'éprouvettes et l'automatisation du traçage de renforts en fin de stage.",
+      "en": "Working measurement rig and CNC plotter, used for coupon characterisation and automated reinforcement tracing by the end of the internship."
+    },
+    "stack": ["ESP32", "C/C++", "ESP-NOW", "LVGL", "SolidWorks"],
+    "languages": {},
+    "image": "images/cmp-composites/daq-cnc-illustration.png",
+    "gallery": [
+      "images/cmp-composites/daq-rig-touchscreen.jpg",
+      "images/cmp-composites/daq-ui-electronics.jpg",
+      "images/cmp-composites/esp32-s3-board.jpg",
+      "images/cmp-composites/strain-gauge-board.jpg",
+      "images/cmp-composites/strain-gauge-triple.jpg",
+      "images/cmp-composites/corexy-frame.jpg",
+      "images/cmp-composites/corexy-assembled.jpg",
+      "images/cmp-composites/plotter-tracing.jpg",
+      "images/cmp-composites/workbench-overview.jpg",
+      "images/cmp-composites/fdm-coupons-printing.jpg",
+      "images/cmp-composites/isel-cnc-machine.jpg"
+    ],
+    "demo": "",
+    "repo": "",
+    "showRepoLink": false,
+    "status": "done",
+    "authors": ["mateo"]
+  }
+]

@@ -1,0 +1,206 @@
+[
+  {
+    "id": "mateo",
+    "name": "Mateo Lassegue",
+    "title": {
+      "fr": "Étudiant ingénieur en mécatronique (apprenti) | Robotique & systèmes",
+      "en": "Mechatronics Engineering Apprentice | Robotics & Systems"
+    },
+    "bio": {
+      "fr": "Étudiant ingénieur en mécatronique en apprentissage chez CMP Composites, avec une expérience concrète en robotique, systèmes embarqués, CAO et prototypage rapide. À l'aise en C/C++, SolidWorks, ESP32 et impression 3D FDM, je recherche un stage d'été de 10 semaines au Royaume-Uni en robotique, systèmes embarqués ou ingénierie R&D.",
+      "en": "Mechatronics engineering apprentice at CMP Composites with hands-on experience in robotics, embedded systems, CAD and rapid prototyping. Skilled in C/C++, SolidWorks, ESP32 and FDM 3D printing, I'm seeking a 10-week summer internship in the UK in robotics, embedded systems or R&D engineering."
+    },
+    "links": {
+      "github": "https://github.com/mateolassegue",
+      "linkedin": "",
+      "email": "mateo.lassegue@gmail.com"
+    },
+    "skills": [
+      {
+        "category": { "fr": "CAO & Fabrication", "en": "CAD & Manufacturing" },
+        "items": ["SolidWorks", "FreeCAD", "FDM 3D Printing", "OrcaSlicer", "PrusaSlicer"]
+      },
+      {
+        "category": { "fr": "Systèmes embarqués", "en": "Embedded & Software" },
+        "items": ["C/C++", "Python", "Linux (Ubuntu)", "Control Systems"]
+      },
+      {
+        "category": { "fr": "Outils & DevOps", "en": "Tools & DevOps" },
+        "items": ["Docker", "Tailscale", "Git"]
+      },
+      {
+        "category": { "fr": "Management & Travail d'équipe", "en": "Management & Teamwork" },
+        "items": ["Travail d'équipe", "Gestion de projet", "Autonomie"]
+      }
+    ],
+    "qualities": { "cad": 5, "embedded": 4, "programming": 3, "ai": 2, "tools": 4, "management": 3 },
+    "highlights": [
+      {
+        "fr": "Apprenti ingénieur mécatronique chez CMP Composites et à l'ENSIBS",
+        "en": "Mechatronics engineering apprentice at CMP Composites and ENSIBS"
+      },
+      {
+        "fr": "Stage R&D : conception d'un système DAQ modulaire (ESP32, interface tactile LVGL)",
+        "en": "R&D internship: designed a modular DAQ system (ESP32, LVGL touchscreen interface)"
+      },
+      {
+        "fr": "Partie hardware du robot CRUBS : conception mécanique et bras robotique",
+        "en": "Hardware lead on the CRUBS robot: mechanical design and robotic arm"
+      }
+    ],
+    "timeline": [
+      {
+        "period": "09/2024 – 04/2026",
+        "title": {
+          "fr": "DUT Génie Industriel et Maintenance",
+          "en": "Higher National Diploma — Industrial Engineering & Maintenance"
+        },
+        "place": "IUT de Lorient",
+        "description": {
+          "fr": "Maintenance industrielle, systèmes électriques et automatisation : reconnaissance des systèmes mécaniques et de leurs pièces (Maintenir), conception de pièces mécaniques sur SolidWorks et sur papier avec cotation (Améliorer), installation de tableaux électriques (Installer).",
+          "en": "Industrial maintenance, electrical systems and automation: identifying mechanical systems and their parts (Maintain), designing mechanical parts on SolidWorks and on paper with dimensioning (Improve), wiring electrical panels (Install)."
+        }
+      },
+      {
+        "period": "02/2026 – 05/2026",
+        "title": {
+          "fr": "Stage ingénieur mécatronique & R&D",
+          "en": "Mechatronics & R&D Engineering Intern"
+        },
+        "place": "CMP Composites, Lorient",
+        "description": {
+          "fr": "Conception d'un système d'acquisition de données (DAQ) modulaire pour essais thermomécaniques sur structures composites, avec jauges de déformation et thermocouples. Programmation de deux ESP32 en C/C++ (ESP-NOW, multiplexage SPI/I²C) et interface tactile LVGL. Conception d'un traceur CNC 2D CoreXY et d'une application C++ de conversion DXF vers G-code.",
+          "en": "Designed a modular data acquisition (DAQ) system for thermomechanical testing of composite structures, with strain gauges and thermocouples. Programmed dual ESP32 microcontrollers in C/C++ (ESP-NOW, SPI/I²C multiplexing) with an LVGL touchscreen interface. Designed a 2D CoreXY CNC plotter and a C++ app converting DXF files to G-code."
+        }
+      },
+      {
+        "period": "09/2026 – présent",
+        "title": {
+          "fr": "Ingénieur en mécatronique (apprentissage)",
+          "en": "Mechatronics Engineering (Degree Apprenticeship)"
+        },
+        "place": "ENSIBS, Lorient",
+        "description": {
+          "fr": "Master d'ingénierie en mécatronique : systèmes embarqués, robotique, CAO et automatisation, intégration matériel/logiciel et prototypage rapide.",
+          "en": "Master of Engineering in Mechatronics: embedded systems, robotics, CAD and automation, hardware/software integration and rapid prototyping."
+        }
+      },
+      {
+        "period": "09/2026 – présent",
+        "title": {
+          "fr": "Apprenti ingénieur mécatronique",
+          "en": "Apprentice Mechatronics Engineer"
+        },
+        "place": "CMP Composites, Lorient",
+        "description": {
+          "fr": "Conception et modélisation de pièces mécaniques et d'outillages sur SolidWorks, workflows de fabrication FDM (ABS/ASA) optimisés sous OrcaSlicer, et support aux projets R&D en conception mécanique et intégration matériel/logiciel.",
+          "en": "Designing and modelling mechanical components and tooling on SolidWorks, developing FDM manufacturing workflows (ABS/ASA) optimised in OrcaSlicer, and supporting R&D projects through mechanical design and hardware/software integration."
+        }
+      }
+    ]
+  },
+  {
+    "id": "rhizlene",
+    "name": "Rhizlène Russo",
+    "title": {
+      "fr": "Étudiante ingénieure en mécatronique | IA & logiciel embarqué",
+      "en": "Mechatronics Engineering Student | AI & Embedded Software"
+    },
+    "bio": {
+      "fr": "Étudiante en 3e année d'ingénierie mécatronique à l'ENSIBS, passionnée par la transformation de concepts en prototypes physiques à l'interface du logiciel embarqué, de la CAO et de l'IA. Combine une expertise en C/C++, Python et C# avec des méthodes d'IA générative pour accélérer l'intégration matériel/logiciel. Recherche une alternance de 2 ans en mécatronique pour septembre 2027.",
+      "en": "3rd-year Mechatronics Engineering student at ENSIBS, passionate about turning concepts into physical prototypes by bridging embedded software, CAD design and AI-assisted workflows. Combines expertise in C/C++, Python and C# with generative AI methods to accelerate hardware-software integration. Seeking a two-year work-study placement in mechatronics starting in September 2027."
+    },
+    "links": {
+      "github": "https://github.com/Sempra56",
+      "linkedin": "https://www.linkedin.com/in/rhizlène-russo",
+      "email": "rhizlenerusso@gmail.com"
+    },
+    "skills": [
+      {
+        "category": { "fr": "Programmation", "en": "Programming" },
+        "items": ["Python", "C", "C++", "C#", "XAML"]
+      },
+      {
+        "category": { "fr": "Outils de développement", "en": "Development Tools" },
+        "items": ["VS Code", "Visual Studio", "Arduino IDE", "Git"]
+      },
+      {
+        "category": { "fr": "IA & Prompt Engineering", "en": "AI & Prompt Engineering" },
+        "items": ["Prompt Engineering", "Gemini AI Studio", "GitHub Copilot", "Claude"]
+      },
+      {
+        "category": { "fr": "Systèmes d'exploitation", "en": "Operating Systems" },
+        "items": ["Linux (Kubuntu)", "Windows 11"]
+      },
+      {
+        "category": { "fr": "Management & Travail d'équipe", "en": "Management & Teamwork" },
+        "items": ["Leadership", "Gestion d'équipe", "Gestion de planning", "Communication", "Gestion de projet"]
+      }
+    ],
+    "qualities": { "cad": 2, "embedded": 4, "programming": 5, "ai": 5, "tools": 4, "management": 5 },
+    "highlights": [
+      {
+        "fr": "Vice-présidente et trésorière du Club Robotique ENSIBS, coordination d'une équipe d'environ 22 membres",
+        "en": "Vice President and Treasurer of the ENSIBS Robotics Club, coordinating a team of around 22 members"
+      },
+      {
+        "fr": "Ambassadrice étudiante du programme éducatif BRIO",
+        "en": "Student Ambassador for the BRIO educational program"
+      },
+      {
+        "fr": "Partie software & IA du robot CRUBS : programmation embarquée et contrôle de trajectoire",
+        "en": "Software & AI lead on the CRUBS robot: embedded programming and trajectory control"
+      }
+    ],
+    "timeline": [
+      {
+        "period": "09/2021 – 07/2024",
+        "title": {
+          "fr": "Baccalauréat Mathématiques & Physique-Chimie (Mention Bien)",
+          "en": "French Baccalaureate — Mathematics & Physics-Chemistry (Honours)"
+        },
+        "place": "Lycée Saint-Louis, Lorient",
+        "description": {
+          "fr": "Spécialités mathématiques et physique-chimie, obtenues avec mention Bien.",
+          "en": "Mathematics and Physics-Chemistry specialities, awarded with Honours."
+        }
+      },
+      {
+        "period": "09/2024 – 06/2026",
+        "title": {
+          "fr": "Licence de physique (parcours renforcé)",
+          "en": "Bachelor's Degree in Physics (Enhanced Track)"
+        },
+        "place": "Faculté des sciences (UBS) & ENSIBS, Lorient",
+        "description": {
+          "fr": "Optique, mécanique analytique, mécanique des solides, électricité, mathématiques générales et avancées, thermodynamique. Ambassadrice étudiante (programme éducatif BRIO).",
+          "en": "Optics, analytical mechanics, solid mechanics, electricity, general & advanced mathematics, thermodynamics. Student Ambassador (BRIO Educational Program)."
+        }
+      },
+      {
+        "period": "09/2026 – présent",
+        "title": {
+          "fr": "Ingénierie en mécatronique",
+          "en": "Mechatronics Engineering"
+        },
+        "place": "ENSIBS, Lorient",
+        "description": {
+          "fr": "Master d'ingénierie en mécatronique : électronique, programmation embarquée, traitement du signal, capteurs/actionneurs et conception mécanique.",
+          "en": "Master of Engineering in Mechatronics: electronics, embedded programming, signal processing, sensors & actuators and mechanical design."
+        }
+      },
+      {
+        "period": "09/2026 – présent",
+        "title": {
+          "fr": "Vice-présidente et trésorière — Club Robotique ENSIBS",
+          "en": "Vice President and Treasurer — ENSIBS Robotics Club"
+        },
+        "place": "ENSIBS Robotics Club, Lorient",
+        "description": {
+          "fr": "Pilotage d'un projet robotique de bout en bout (CAO, électronique, programmation embarquée) et coordination d'une équipe d'environ 22 membres actifs aux côtés du président.",
+          "en": "Leading an end-to-end robotics project (CAD, electronics, embedded programming) and coordinating a team of around 22 active members alongside the President."
+        }
+      }
+    ]
+  }
+]
